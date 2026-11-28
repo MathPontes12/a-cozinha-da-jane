@@ -3,7 +3,7 @@ import SwitchCase from "./Description/SwitchCase"
 import Footer from "./Footer/Footer"
 
 
-const Description = ({ nome, imagem, preparado, congelado, outros, sabores, Voltar, categoria }) => {
+const Description = ({ nome, imagem, preparado, congelado, outros, opcoes, sabores, Voltar, categoria }) => {
 
     const fazerPedido = (nome) => {
 
@@ -30,7 +30,7 @@ const Description = ({ nome, imagem, preparado, congelado, outros, sabores, Volt
 
                     <div className="flex flex-col items-center mt-[50px] gap-[40px]">
 
-                        <SwitchCase nome={nome} preparado={preparado} sabores={sabores} congelado={congelado} outros={outros} />
+                        <SwitchCase nome={nome} preparado={preparado} sabores={sabores} congelado={congelado} outros={outros} opcoes={opcoes} />
 
                         <button onClick={() => fazerPedido(nome)} className="flex justify-center border-[1px] p-[12px] mt-[20px]
                     bg-roxo text-white text-[20px] rounded-[20px] font-secundaria hover:scale-110 cursor-pointer">

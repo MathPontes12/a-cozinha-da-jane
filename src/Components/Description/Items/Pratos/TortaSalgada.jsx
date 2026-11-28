@@ -14,6 +14,11 @@ const TortaSalgada = ({ preparado, sabores }) => {
                             <p className="font-secundaria text-[26px] text-white">{itens.preco}</p>
                             <p className="font-secundaria text-[14px] text-white"> {itens.unidades} </p>
                         </div>
+                        <hr className="w-full h-[2px] bg-white border-white" />
+                        <div className="flex place-items-end gap-[10px] pl-[30px]">
+                            <p className="font-secundaria text-[26px] text-white">{itens.precoPorcao}</p>
+                            <p className="font-secundaria text-[14px] text-white"> {itens.unidades2} </p>
+                        </div>
                     </article>
                 </Price>
 

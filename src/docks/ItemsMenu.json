@@ -1,4 +1,4 @@
-{   
+{
     "Salgadinhos": [
         {
             "id": "1",
@@ -26,19 +26,19 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 100,00",
+                    "preco": "R$ 115,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 30,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 80,00",
+                    "preco": "R$ 90,00",
                     "unidades": "/ 100 unidades",
-                    "precoPorcao": "R$ 25,00",
-                    "unidades2": "/ porção"
+                    "precoPorcao": "R$ 30,00",
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         },
@@ -51,21 +51,21 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 110,00",
+                    "preco": "R$ 125,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 90,00",
+                    "preco": "R$ 96,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
-            ]          
+            ]
         },
         {
             "id": "3",
@@ -76,21 +76,21 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 110,00",
+                    "preco": "R$ 125,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 90,00",
+                    "preco": "R$ 96,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
-            ]     
+            ]
         },
         {
             "id": "4",
@@ -101,21 +101,21 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 110,00",
+                    "preco": "R$ 125,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 90,00",
+                    "preco": "R$ 96,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
-            ]  
+            ]
         },
         {
             "id": "5",
@@ -126,21 +126,21 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 110,00",
+                    "preco": "R$ 125,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 90,00",
+                    "preco": "R$ 96,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
-            ]  
+            ]
         },
         {
             "id": "6",
@@ -173,21 +173,21 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 110,00",
+                    "preco": "R$ 125,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 90,00",
+                    "preco": "R$ 96,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
-            ]  
+            ]
         },
         {
             "id": "7",
@@ -215,10 +215,10 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 120,00",
+                    "preco": "R$ 135,00",
                     "unidades": "/ 100 unidades",
-                    "precoPorcao": "R$ 40,00",
-                    "unidades2": "/ porção"
+                    "precoPorcao": "R$ 35,00",
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         },
@@ -238,10 +238,10 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 120,00",
+                    "preco": "R$ 135,00",
                     "unidades": "/ 100 unidades",
-                    "precoPorcao": "R$ 40,00",
-                    "unidades2": "/ porção"
+                    "precoPorcao": "R$ 35,00",
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         },
@@ -254,10 +254,10 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 120,00",
+                    "preco": "R$ 135,00",
                     "unidades": "/ 100 unidades",
-                    "precoPorcao": "R$ 40,00",
-                    "unidades2": "/ porção"
+                    "precoPorcao": "R$ 35,00",
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         },
@@ -277,10 +277,10 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 120,00",
+                    "preco": "R$ 135,00",
                     "unidades": "/ 100 unidades",
-                    "precoPorcao": "R$ 40,00",
-                    "unidades2": "/ porção"
+                    "precoPorcao": "R$ 35,00",
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         },
@@ -300,36 +300,33 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 120,00",
+                    "preco": "R$ 135,00",
                     "unidades": "/ 100 unidades",
-                    "precoPorcao": "R$ 40,00",
-                    "unidades2": "/ porção"
+                    "precoPorcao": "R$ 35,00",
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         }
     ],
-
-
-
     "Bolinhos": [
         {
             "id": "1",
             "categoria": "Bolinhos",
             "nome": "Bolinho de Bacalhau",
             "imagem": "bolinhodebacalhau",
-            "preçoApartir": "R$ 98,00",
+            "preçoApartir": "R$ 120,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 135,00",
-                    "unidades": "/ kg"
+                    "preco": "R$ 145,00",
+                    "unidades": "/ 1 kg"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 98,00",
-                    "unidades": "/ kg"
+                    "preco": "R$ 120,00",
+                    "unidades": "/ 1 kg (40 unidades)"
                 }
             ]
         },
@@ -338,30 +335,23 @@
             "categoria": "Bolinhos",
             "nome": "Bolinho de Feijoada",
             "imagem": "bolinhodefeijoada",
-            "preçoApartir": "R$ 28,00",
+            "preçoApartir": "R$ 38,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 42,00",
+                    "preco": "R$ 50,00",
                     "unidades": "/ 10 unidades"
                 }
             ],
             "congelado": [
                 {
                     "id": "1",
-                    "preco": "R$ 28,00",
+                    "preco": "R$ 38,00",
                     "unidades": "/ 10 unidades"
                 }
             ]
         }
-
     ],
-
-
-
-
-
-
     "Empadas": [
         {
             "id": "1",
@@ -389,10 +379,10 @@
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 110,00",
+                    "preco": "R$ 125,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         },
@@ -401,53 +391,108 @@
             "categoria": "Empadas",
             "nome": "Empadão",
             "imagem": "empadao",
-            "sabores": [
+            "preçoApartir": "R$ 20,00",
+            "opcoes": [
                 {
                     "id": "1",
                     "nome": "Frango",
-                    "cor": "bg-[#FFCB3D]"
+                    "valores": [
+                        {
+                            "id": "1",
+                            "preco": "R$ 55,00",
+                            "unidades": "/ 1 kg"
+                        },
+                        {
+                            "id": "1",
+                            "preco": "R$ 90,00",
+                            "unidades": "/ 2 kg"
+                        }
+                    ]
                 },
                 {
                     "id": "2",
                     "nome": "Camarão",
-                    "cor": "bg-[#EFAF56]"
+                    "valores": [
+                        {
+                            "id": "1",
+                            "preco": "R$ 65,00",
+                            "unidades": "/ 1 kg"
+                        },
+                        {
+                            "id": "1",
+                            "preco": "R$ 110,00",
+                            "unidades": "/ 2 kg"
+                        }
+                    ]
                 },
                 {
                     "id": "3",
+                    "nome": "Pernil",
+                    "valores": [
+                        {
+                            "id": "1",
+                            "preco": "R$ 65,00",
+                            "unidades": "/ 1 kg"
+                        },
+                        {
+                            "id": "1",
+                            "preco": "R$ 110,00",
+                            "unidades": "/ 2 kg"
+                        }
+                    ]
+                },
+                {
+                    "id": "4",
+                    "nome": "Frango com palmito",
+                    "valores": [
+                        {
+                            "id": "1",
+                            "preco": "R$ 70,00",
+                            "unidades": "/ 1 kg"
+                        },
+                        {
+                            "id": "1",
+                            "preco": "R$ 115,00",
+                            "unidades": "/ 2 kg"
+                        }
+                    ]
+                },
+                {
+                    "id": "5",
                     "nome": "Bacalhau",
-                    "cor": "bg-[#C4ECFF]"
-                }
-            ],
-            "preçoApartir": "R$ 35,00",
-            "preparado": [
+                    "valores": [
+                        {
+                            "id": "1",
+                            "preco": "R$ 75,00",
+                            "unidades": "/ 1 kg"
+                        },
+                        {
+                            "id": "1",
+                            "preco": "R$ 135,00",
+                            "unidades": "/ 2 kg"
+                        }
+                    ]
+                },
                 {
-                    "id": "1",
-                    "preco": "R$ 80,00",
-                    "unidades": "/ Grande",
-                    "precoPorcao": "R$ 45,00",
-                    "unidades2": "/ Médio",
-                    "preco3": "R$ 35,00",
-                    "unidades3": "/ Pequeno"
-                }
-            ],
-            "congelado": [
+                    "id": "6",
+                    "nome": "Siri",
+                    "valores": [
+                        {
+                            "preco": "R$ 70,00",
+                            "unidades": "/ 1 kg"
+                        }
+                    ]
+                },
                 {
-                    "id": "1",
-                    "preco": "R$ 95,00",
-                    "unidades": "/ Grande",
-                    "precoPorcao": "R$ 55,00",
-                    "unidades2": "/ Médio",
-                    "preco3": "R$ 35,00",
-                    "unidades3": "/ Pequeno"
-                }
-            ],
-            "outros": [
-                {
-                    "id": "1",
-                    "preco": "R$ 120,00",
-                    "unidades": "/ Grande",
-                    "precoPorcao": "R$ 68,00",
-                    "unidades2": "/ Médio"
+                    "id": "7",
+                    "nome": "Empadão pequeno - Frango ou camarão",
+                    "valores": [
+                        {
+                            "id": "1",
+                            "preco": "R$ 20,00",
+                            "unidades": "/ unidade"
+                        }
+                    ]
                 }
             ]
         },
@@ -470,30 +515,23 @@
                     "preco": "R$ 110,00",
                     "unidades": "/ 100 unidades",
                     "precoPorcao": "R$ 35,00",
-                    "unidades2": "/ porção"
+                    "unidades2": "/ 25 unidades"
                 }
             ]
         }
     ],
-   
-
-
-
-
-
-
     "Pratos": [
         {
             "id": "1",
             "categoria": "Pratos",
             "nome": "Sacanagem",
             "imagem": "sacanagem",
-            "preçoApartir": "R$ 45,00",
+            "preçoApartir": "R$ 60,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 45,00",
-                    "unidades": "/ 30 unidades"
+                    "preco": "R$ 60,00",
+                    "unidades": "/ unidade"
                 }
             ]
         },
@@ -502,12 +540,12 @@
             "categoria": "Pratos",
             "nome": "Batatinhas Temperadas",
             "imagem": "batatinhas",
-            "preçoApartir": "R$ 30,00",
+            "preçoApartir": "R$ 40,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 30,00",
-                    "unidades": "/ 500 gramas"
+                    "preco": "R$ 40,00",
+                    "unidades": "/ unidade"
                 }
             ]
         },
@@ -523,25 +561,18 @@
                     "cor": "bg-[#FFCB3D]"
                 }
             ],
-            "preçoApartir": "R$ 45,00",
+            "preçoApartir": "R$ 55,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 45,00",
-                    "unidades": "/ unidade"
+                    "preco": "R$ 55,00",
+                    "unidades": "/ travessa",
+                    "precoPorcao": "R$ 10,00",
+                    "unidades2": "/ individual"
                 }
             ]
         }
     ],
-
-
-
-
-
-
-
-
-    
     "Doces": [
         {
             "id": "1",
@@ -555,14 +586,16 @@
                     "cor": "bg-[#FFDEA2]"
                 }
             ],
-            "preçoApartir": "R$ 48,00",
+            "preçoApartir": "R$ 62,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 48,00",
-                    "unidades": "/ Pequeno",
-                    "precoPorcao": "R$ 70,00",
-                    "unidades2": "/ Médio"
+                    "preco": "R$ 62,00",
+                    "unidades": "/ 1 kg",
+                    "precoPorcao": "R$ 95,00",
+                    "unidades2": "/ 1,5 kg",
+                    "preco3": "R$ 115,00",
+                    "unidades3": "/ 2 kg"
                 }
             ]
         },
@@ -578,14 +611,12 @@
                     "cor": "bg-[#b88b5c]"
                 }
             ],
-            "preçoApartir": "R$ 48,00",
+            "preçoApartir": "R$ 70,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 48,00",
-                    "unidades": "/ Pequeno",
-                    "precoPorcao": "R$ 70,00",
-                    "unidades2": "/ Médio"
+                    "preco": "R$ 70,00",
+                    "unidades": "/ 1 kg"
                 }
             ]
         },
@@ -604,14 +635,81 @@
                     "id": "2",
                     "nome": "Limão",
                     "cor": "bg-[#CAFFB6]"
+                },
+                {
+                    "id": "3",
+                    "nome": "Maracujá",
+                    "cor": "bg-[#FFD95A]"
                 }
-
             ],
-            "preçoApartir": "R$ 90,00",
+            "preçoApartir": "R$ 50,00",
             "preparado": [
                 {
                     "id": "1",
-                    "preco": "R$ 90,00"
+                    "preco": "R$ 95,00",
+                    "unidades": "/ Torta de lim?o ou maracuj? - G"
+                },
+                {
+                    "id": "2",
+                    "preco": "R$ 50,00",
+                    "unidades": "/ Torta de lim?o ou maracuj? - P"
+                },
+                {
+                    "id": "3",
+                    "preco": "R$ 100,00",
+                    "unidades": "/ Banoffee - G"
+                },
+                {
+                    "id": "4",
+                    "preco": "R$ 55,00",
+                    "unidades": "/ Banoffee - P"
+                }
+            ]
+        },
+        {
+            "id": "4",
+            "categoria": "Doces",
+            "nome": "Quindão",
+            "imagem": "quindao",
+            "preçoApartir": "R$ 75,00",
+            "preparado": [
+                {
+                    "id": "1",
+                    "preco": "R$ 75,00",
+                    "unidades": "/ 600 g"
+                }
+            ]
+        },
+        {
+            "id": "5",
+            "categoria": "Doces",
+            "nome": "Mini-quindim",
+            "imagem": "miniquindim",
+            "preçoApartir": "R$ 150,00",
+            "preparado": [
+                {
+                    "id": "1",
+                    "preco": "R$ 150,00",
+                    "unidades": "/ 100 unidades (10 g cada)"
+                }
+            ]
+        },
+        {
+            "id": "6",
+            "categoria": "Doces",
+            "nome": "Rabanada",
+            "imagem": "rabanada",
+            "preçoApartir": "R$ 4,00",
+            "preparado": [
+                {
+                    "id": "1",
+                    "preco": "R$ 50,00",
+                    "unidades": "/ 15 unidades"
+                },
+                {
+                    "id": "1",
+                    "preco": "R$ 4,00",
+                    "unidades": "/ unidade"
                 }
             ]
         }

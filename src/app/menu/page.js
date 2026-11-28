@@ -38,6 +38,7 @@ const PageMenu = () => {
             preparado={ItemSelecionado.preparado}
             congelado={ItemSelecionado.congelado}
             outros={ItemSelecionado.outros}
+            opcoes={ItemSelecionado.opcoes}
             sabores={ItemSelecionado.sabores}
             Voltar={clicarPraVoltar}
             

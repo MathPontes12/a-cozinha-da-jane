@@ -1,6 +1,7 @@
 import BolinhoDeBacalhau from "./Items/Bolinhos/DeBacalhau";
 import BolinhoDeFeijoada from "./Items/Bolinhos/DeFeijoada";
 import Brigadeirao from "./Items/Doces/Brigadeirao";
+import DoceSimples from "./Items/Doces/DoceSimples";
 import Pudim from "./Items/Doces/Pudim";
 import Travessa from "./Items/Doces/Travessas";
 import Empada from "./Items/Empadas/Empada";
@@ -57,7 +58,7 @@ const SwitchCase = ({ nome, ...props }) => {
         case "Empada Doce":
             return <EmpadaDoce {...props} />;
         case "Empadão":
-            return <Empadao {...props} tipo1="Frango" tipo2="Camarão" tipo3="Bacalhau"/>;
+            return <Empadao {...props} />;
 
 
         case "Bolinho de Bacalhau":
@@ -82,6 +83,10 @@ const SwitchCase = ({ nome, ...props }) => {
             return <Brigadeirao {...props} />;
         case "Travessa Gelada":
             return <Travessa {...props} />;
+        case "Quindão":
+        case "Mini-quindim":
+        case "Rabanada":
+            return <DoceSimples {...props} />;
 
         default:
             return null;
